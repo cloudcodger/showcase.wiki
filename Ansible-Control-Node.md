@@ -54,6 +54,9 @@ Step 2: Install, create and activate a `pyenv`. The `pyenv install --list` comma
 ```bash
 pyenv install 3.14
 pyenv virtualenv 3.14 venv3.14
+# You can skip these if you run the 'source ~/.zshrc' below
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
 pyenv activate venv3.14
 ```
 
